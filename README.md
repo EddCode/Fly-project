@@ -15,3 +15,27 @@ Tecnologías utilizadas:
 - Streamlit
 - Pandas
 - Plotly Express
+
+
+### Pasos para lanzar la applicacion
+
+* Para seguir buenas practicas hay que crear un virtual environment con Python
+* Lanzar el entorno virtual
+* Instalar las dependencias listadas en el `requirements.txt`
+* Ejecutar la app
+
+```bash
+$ python3 -m venv venv
+```
+
+> Dependiendo del tipo de shell que estes usando es el activate que te saldra#!/bin/bash
+
+```bash
+$ source venv/bin/activate.sh
+$ pip install -r requirements.txt
+```
+
+La app corre en `http://localhost:8501`
+```bash
+$ streamlit run app.py
+```
